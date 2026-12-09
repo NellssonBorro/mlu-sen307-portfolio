@@ -164,7 +164,7 @@ experience:
 # ── Projects ───────────────────────────────────────────────────────────
 # Set featured: true to show in the Featured section (max 3 recommended)
 projects:
-  - title: "Week 1: Bad Design Hunt"
+  - name: "Week 1: Bad Design Hunt"
     description: "Annotated screenshots of three interfaces with layout and accessibility problems, with proposed fixes."
     imageUrl: "images/week01-bad-designs-1.png"
     
