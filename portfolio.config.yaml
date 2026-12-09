@@ -167,9 +167,6 @@ projects:
   - title: "Week 1: Bad Design Hunt"
     description: "Annotated screenshots of three interfaces with layout and accessibility problems, with proposed fixes."
     imageUrl: "images/week01-bad-designs-1.png"
-    links:
-      - label: "View Figma File"
-        url: "https://www.figma.com/design/RyRQRtOXj8eWntq3pnr4JG/SEN307-Nelson-Lab01?node-id=0-1
     
   - name: "OpenDesk"
     description: "An open-source project management tool built with React and Go. 2.3k GitHub stars. Real-time updates via WebSockets."
